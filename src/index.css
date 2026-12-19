@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Marcellus&family=Noto+Sans+Devanagari:wght@500;600&display=swap');
+@import "tailwindcss";
+
+/*
+  Digital Yatayat palette
+  deodar     pine green of the hill forests, used for dark surfaces
+  rhododendron  Nepal's national flower, used for the main action colour
+  brass      thin rules and small highlights
+  paper      cool off-white page background
+*/
+@theme {
+  --color-primary: #9b2335;
+  --color-deodar: #123b33;
+  --color-deodar-deep: #0b2722;
+  --color-brass: #b8975a;
+  --color-brass-light: #d6bd86;
+  --color-paper: #eceee8;
+  --color-ticket: #fbfbf8;
+  --color-ink: #16211e;
+  --color-mute: #5d6b66;
+  --color-line: #d9ddd5;
+
+  --font-display: "Marcellus", Georgia, serif;
+  --font-sans: "Albert Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.font-deva {
+  font-family: "Noto Sans Devanagari", sans-serif;
+}
+
+/* printing a ticket: only the ticket itself, on white */
+@media print {
+  body {
+    background: #fff;
+  }
+}

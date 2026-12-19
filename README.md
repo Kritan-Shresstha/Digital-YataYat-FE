@@ -22,3 +22,4 @@ The backend (`Project-be`) must be running on the address in `VITE_API_URL`.
 - `src/constants/site.ts` contact details, cities and amenities. Change the sample details here.
 
 Times are stored in UTC and shown in Nepal time (UTC+05:45).
+# Digital-YataYat-FE
